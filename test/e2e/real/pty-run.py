@@ -15,6 +15,8 @@ import select
 import signal
 import sys
 
+import utils.transport
+import utils.session
 REPLIES = [
     (b'\x1b[6n', b'\x1b[1;1R'),
     (b'\x1b[c', b'\x1b[?62c'),
